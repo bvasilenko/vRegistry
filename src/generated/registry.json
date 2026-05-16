@@ -1,0 +1,74 @@
+{
+  "version": "0.1.0",
+  "generatedAt": "1970-01-01T00:00:00.000Z",
+  "entries": [
+    {
+      "id": "badge",
+      "name": "Badge",
+      "category": "primitive",
+      "description": "Inline status badge with variant slots.",
+      "dependencies": [],
+      "source": {
+        "package": "@booga/vui",
+        "importPath": "components/Badge",
+        "exportName": "Badge"
+      },
+      "exampleProps": {
+        "variant": "outline",
+        "children": "New"
+      }
+    },
+    {
+      "id": "button",
+      "name": "Button",
+      "category": "primitive",
+      "description": "Polymorphic button primitive. CVA variants, ARIA defaults.",
+      "dependencies": [],
+      "source": {
+        "package": "@booga/vui",
+        "importPath": "components/Button",
+        "exportName": "Button"
+      },
+      "exampleProps": {
+        "variant": "default",
+        "children": "Click me"
+      }
+    },
+    {
+      "id": "cta-split",
+      "name": "CtaSplit",
+      "category": "block",
+      "description": "Split call-to-action with headline and primary action slot.",
+      "dependencies": [
+        "@booga/vui"
+      ],
+      "source": {
+        "package": "@booga/vblocks",
+        "importPath": "cta/CtaSplit/index",
+        "exportName": "CtaSplit"
+      },
+      "exampleProps": {
+        "headline": "Start building.",
+        "ctaLabel": "Get started"
+      }
+    },
+    {
+      "id": "hero-split",
+      "name": "HeroSplit",
+      "category": "block",
+      "description": "Split-layout hero section with image column and content column.",
+      "dependencies": [
+        "@booga/vui"
+      ],
+      "source": {
+        "package": "@booga/vblocks",
+        "importPath": "hero/HeroSplit/index",
+        "exportName": "HeroSplit"
+      },
+      "exampleProps": {
+        "headline": "Build faster.",
+        "subline": "Ship components, not glue code."
+      }
+    }
+  ]
+}
