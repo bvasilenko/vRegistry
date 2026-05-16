@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 bvasilenko
+
 import { describe, it, expect, afterEach } from "vitest";
 import { readFile, rm } from "fs/promises";
 import { join } from "path";

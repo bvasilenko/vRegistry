@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 bvasilenko
+
 import { existsSync } from "fs";
 import { join } from "path";
 import type { ScanTarget } from "./types.ts";

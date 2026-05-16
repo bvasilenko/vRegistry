@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 bvasilenko
+
 import { readFile, writeFile, mkdir } from "fs/promises";
 import { dirname, join } from "path";
 import { RegistrySchema, type RegistryEntry, type Registry } from "../schemas.ts";

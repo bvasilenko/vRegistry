@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 bvasilenko
+
 import { dirname, join } from "path";
 import { fileURLToPath } from "url";
 import { scanAll } from "../build/scanner.ts";

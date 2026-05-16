@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 bvasilenko
+
 import { join } from "path";
 import { pathToFileURL } from "url";
 import { RegistryEntrySchema, type RegistryEntry } from "../schemas.ts";

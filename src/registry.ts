@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 bvasilenko
+
 import { RegistrySchema, type Category, type Registry, type RegistryEntry } from "./schemas.ts";
 import rawData from "./generated/registry.json";
 

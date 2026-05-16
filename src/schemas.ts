@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 bvasilenko
+
 import { z } from "zod";
 
 export const CategorySchema = z.enum([

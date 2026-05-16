@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 bvasilenko
+
 import { describe, it, expect } from "vitest";
 import { findById, findByCategory, registry } from "../src/index.ts";
 
