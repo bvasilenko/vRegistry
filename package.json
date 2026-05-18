@@ -1,6 +1,6 @@
 {
   "name": "@booga/vregistry",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Component catalog for vUi primitives and vBlocks sections. Queryable JSON registry, npm + CDN dual distribution, CLI scaffold support.",
   "type": "module",
   "main": "./dist/index.cjs",
@@ -35,8 +35,8 @@
     "zod": "^3.0.0"
   },
   "peerDependencies": {
-    "@booga/vblocks": "^0.1.0",
-    "@booga/vui": "^0.1.0"
+    "@booga/vblocks": "^0.3.0",
+    "@booga/vui": "^0.3.0"
   },
   "peerDependenciesMeta": {
     "@booga/vblocks": { "optional": true },
